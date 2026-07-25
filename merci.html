@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidature Reçue - CFP-MD</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        'brand-blue': '#00539C', 'brand-blue-light': '#006ace',
+                        'neutral-800': '#1F2937', 'neutral-600': '#4B5563',
+                        'success-green': '#10B981'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-neutral-800 flex flex-col min-h-screen">
+
+    <header class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+       <nav class="container mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+            <a href="index.php" class="flex-shrink-0"><img src="./assets/images/logo-cfp-md.png" alt="Logo CFP-MD" class="h-14 w-14 sm:h-16 sm:w-16"></a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.php" class="text-neutral-600 hover:text-brand-blue transition-colors duration-300">Accueil</a>
+                <a href="formations.php" class="text-neutral-600 hover:text-brand-blue transition-colors duration-300">Formations</a>
+                <a href="a-propos.php" class="text-neutral-600 hover:text-brand-blue transition-colors duration-300">À propos</a>
+                <a href="contact.php" class="text-neutral-600 hover:text-brand-blue transition-colors duration-300">Contact</a>
+            </div>
+            <div class="flex items-center">
+                 <a href="admission.php" class="hidden md:block bg-brand-blue text-white font-bold py-2 px-6 rounded-full shadow-lg">Admission</a>
+                <div class="md:hidden ml-4">
+                    <button id="hamburger-button" class="text-neutral-800 focus:outline-none"><svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+                </div>
+            </div>
+       </nav>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center py-16 lg:py-20">
+        <div class="container mx-auto px-4 sm:px-6 text-center">
+            <div class="max-w-2xl mx-auto bg-white p-10 rounded-xl shadow-lg border border-gray-200">
+                
+                <!-- Icône de succès -->
+                <div class="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-success-green">
+                    <svg class="h-10 w-10 text-white" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                    </svg>
+                </div>
+
+                <h1 class="text-3xl font-bold text-neutral-800 mt-6">Merci !</h1>
+                <p class="mt-4 text-lg text-neutral-600">
+                    Votre candidature a bien été enregistrée.
+                </p>
+                <p class="mt-2 text-neutral-600">
+                    Notre équipe va l'examiner attentivement et nous vous contacterons très prochainement par email ou par téléphone.
+                </p>
+                <div class="mt-8">
+                    <a href="index.php" class="bg-brand-blue text-white font-bold py-3 px-8 rounded-full shadow-lg transition hover:bg-brand-blue-light">
+                        Retour à l'accueil
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="bg-neutral-800 text-white">
+       <div class="container mx-auto px-6 py-8">
+            <div class="text-center">
+                <p>© 2025 CFP-MD. Tous droits réservés.</p>
+            </div>
+       </div>
+    </footer>
+
+</body>
+</html>

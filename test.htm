@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="keyword" content="Education Flow Techflection">
+    <meta name="description" content="techflection">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="https://www.iues-univ.com/uploads/frontend/images/fav_icon1.png">
+    <title>PRÉ-INSCRIPTION - Institut Universitaire et Stratégique de l'Estuaire</title>
+    <!-- Bootstrap -->
+
+    <link href="https://www.iues-univ.com/assets/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Template CSS Files  -->
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/vendor/font-awesome/css/all.min.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/frontend/plugins/animate.min.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/frontend/css/responsive.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/frontend/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/vendor/select2/css/select2.min.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/vendor/sweetalert/sweetalert-custom.css">
+    <link rel="stylesheet"
+        href="https://www.iues-univ.com/assets/vendor/bootstrap-datepicker/css/bootstrap-datepicker.standalone.css">
+    <link rel="stylesheet"
+        href="https://www.iues-univ.com/assets/vendor/bootstrap-fileupload/bootstrap-fileupload.min.css">
+    <link href="https://www.iues-univ.com/assets/frontend/css/css-order/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/frontend/css/css-order/online-course.css">
+
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/frontend/plugins/magnific-popup/magnific-popup.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/css/my-style.css">
+    <link rel="stylesheet" href="https://www.iues-univ.com/assets/frontend/css/style.css">
+
+    <style>
+        .bg-my-primary {
+            background: #4A9AE2 !important;
+            color: white !important;
+            border-radius: 3px !important;
+        }
+
+        .bg-my-purple {
+            background: #AF09D5 !important;
+            color: white !important;
+            border-radius: 3px !important;
+        }
+
+        .my-primary {
+            color: #4A9AE2 !important;
+        }
+
+        .my-purple {
+            color: #202C45 !important;
+        }
+
+        .logo.smaller img {
+            width: 30px !important;
+            height: auto;
+            transition: max-width 0.3s ease-in-out, height 0.3s ease-in-out;
+        }
+    </style>
+    <script src="https://www.iues-univ.com/assets/vendor/jquery/jquery.min.js"></script>
+    <!-- If user have enabled CSRF proctection this function will take care of the ajax requests and append custom header for CSRF -->
+    <script type="text/javascript">
+        var base_url = "https://www.iues-univ.com/";
+        var csrfData = { "school_csrf_name": "f6fad8dbc75f17b90cace7b389bb6d84" };
+        $(function ($) {
+            $.ajaxSetup({
+                data: csrfData
+            });
+        });
+    </script>
+
+
+    <!-- Web Application Manifest -->
+    <link rel="manifest" href="./manifest.json">
+    <!-- Chrome for Android theme color -->
+    <meta name="theme-color" content="#6e8fd4">
+
+    <!-- Add to homescreen for Chrome on Android -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="EDUFLOW">
+    <link rel="icon" sizes="512x512" href="https://www.iues-univ.com/assets/images/insam.png">
+
+    <!-- Add to homescreen for Safari on iOS -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="EDUFLOW">
+    <link rel="apple-touch-icon" href="https://www.iues-univ.com/assets/images/insam.png">
+
+    <script type="text/javascript">
+        // Initialize the service worker
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/serviceworker.js', {
+                scope: '/'
+            }).then(function (registration) {
+                // Registration was successful
+            }, function (err) {
+                // registration failed :(
+                console.log('Service Worker registration failed: ', err);
+            });
+        }
+    </script><!-- html header -->
+    <!-- Google Analytics -->
+
+    <!-- Theme Color Options -->
+    <script type="text/javascript">
+        document.documentElement.style.setProperty('--thm-primary', 'rgba(10, 121, 217, 0.74)');
+        document.documentElement.style.setProperty('--thm-hover', '#ef139b');
+        document.documentElement.style.setProperty('--thm-text', '#232323');
+        document.documentElement.style.setProperty('--thm-secondary-text', '#8d8d8d');
+        document.documentElement.style.setProperty('--thm-footer-text', '#8d8d8d');
+        document.documentElement.style.setProperty('--thm-radius', '1');
+    </script>
+</head>
+
+<body>
+    <!-- <button id="install_button">Installer l'application</button> -->
+
+    <!-- Preloader -->
+    <!-- <div class="loader-container">
+		<div class="lds-dual-ring"></div>
+	</div> -->
+    <style>
+        .nav-item.complainbtn {
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .nav-item.complainbtn:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, #990478, #ff7b00);
+            z-index: -1;
+            transform: translateX(-100%);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .nav-item.complainbtn:hover:before {
+            transform: translateX(0);
+        }
+
+        .nav-item.complainbtn .hover-animation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, #990478, #ff7b00);
+            z-index: -2;
+            animation: hoverAnimation 5s infinite linear;
+        }
+
+        .nav-item.complainbtn2 .hover-animation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, #154A34, #DAB430) !important;
+            z-index: -2;
+            animation: hoverAnimation 5s infinite linear;
+        }
+
+        .nav-item.complainbtn2:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, #154A34, #DAB430) !important;
+            z-index: -1;
+            transform: translateX(-100%);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        @keyframes hoverAnimation {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
+        }
+    </style>
+
+
+    <div class="topsection">
+        <section class="newsarea">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 col-sm-12">
+                        <div class="newscontent">
+
+
+                            <div class="newstab">dernières nouvelles</div>
+                            <div class="newscontent">
+                                <marquee class="" behavior="scroll" direction="left" onmouseover="this.stop();"
+                                    onmouseout="this.start();">
+                                    <ul id="" class="">
+                                    </ul>
+                                </marquee>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="toparea">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-6">
+                        <ul class="toplist">
+                            <li><a href="mailto:info@iues-univ.com"><i class="fa fa-envelope"></i>info@iues-univ.com</a>
+                        </ul>
+                    </div><!--./col-md-5-->
+                    <div class="col-lg-6 col-md-6 col-sm-6">
+                        <ul class="topicon">
+                            <li><a href="https://www.facebook.com/Institutuniversitaireetstrategiquedelestuaire/"
+                                    target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="https://twitter.com/insam66222085" target="_blank"><i
+                                        class="fab fa-twitter"></i></a></li>
+                            <li><a href="https://www.youtube.com/channel/UChbDD3oE5i04QMFJoiBJS8g" target="_blank"><i
+                                        class="fab fa-youtube"></i></a></li>
+                            <li><a href="https://google.com" target="_blank"><i class="fab fa-google-plus-g"></i></a>
+                            </li>
+                            <li><a href="https://cm.linkedin.com/company/iues-insam" target="_blank"><i
+                                        class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </li>
+                            <li><a href="www.pinterest.com/insambafoussam" target="_blank"><i
+                                        class="fab fa-pinterest-p"></i></a></li>
+                        </ul>
+                    </div><!--./col-md-6-->
+                </div>
+            </div>
+        </div><!--./toparea-->
+
+    </div>
+
+    <!-- Header Starts -->
+    <header class="main-header">
+        <!-- Nested Container Starts -->
+        <!-- Navbar Starts -->
+        <div class="stricky" id="strickyMenu" style="background-color: #f8f9fb;">
+            <div class="container-md px-md-0">
+
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-3 col-sm-5">
+                            <a class="logo" href="https://www.iues-univ.com/"><img class="img-fluid"
+                                    src="https://www.iues-univ.com/uploads/frontend/images/logo1.png" id="scroll-logo"
+                                    alt=""></a>
+                        </div><!--./col-md-4-->
+                        <div class="col-md-9 col-sm-7">
+                            <ul class="header-extras">
+
+                                <li><i class="fa fa-phone i-plain"></i>
+                                    <div class="he-text">appelez-nous<span>+237 690 10 90 91/ 671 29 21 77</span></div>
+                                </li>
+                                <li>
+                                    <a class="complainbtn"
+                                        href="https://www.iues-univ.com/communication/mailbox/inbox">Tableau de bord</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <nav id="nav" class="border-top navbar-expand-lg" role="navigation">
+                    <div class="container-md px-md-0">
+                        <!-- Logo Starts -->
+                        <!-- Logo Ends -->
+                        <!-- Collapse Button Starts -->
+
+                        <button class="navbar-toggler me-4 collapsed" style="margin-top: 40px !important;" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="fa fa-bars"></span>
+                        </button>
+                        <!-- Collapse Button Ends -->
+                        <!-- Navbar Collapse Starts -->
+                        <div id="mainNav" class="navbar-collapse collapse">
+                            <ul class="nav navbar-nav ml-auto navbar-style3">
+                                <li class="nav-item">
+                                    <a href="https://www.iues-univ.com/iste/" class="nav-link">
+                                        Accueil
+                                    </a>
+                                </li>
+                                <li class="nav-item dropdown active">
+                                    <a href="https://www.iues-univ.com#promoter" class="nav-link">
+                                        IUEs Insam<span class="arrow"></span>
+                                    </a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <a class="dropdown-item" href="https://www.iues-univ.com#promoter">MOT DU
+                                            PROMOTEUR</a>
+                                        <a class="dropdown-item" href="https://www.iues-univ.com/#why-us">POURQUOI
+                                            CHOISIR IUEs Insam</a>
+                                        <a class="dropdown-item" target='_blank'
+                                            href="https://www.iues-univ.com/home/formation_aec">FORMATION CONTINUE
+                                            AEC</a>
+                                        <a class="dropdown-item" href="https://www.iues-univ.com#services">PARTENAIRES
+                                            ACADÉMIQUES</a>
+                                        <a class="dropdown-item active"
+                                            href="https://www.iues-univ.com/iste/admission">Inscription</a>
+                                        <a class="dropdown-item" href="https://www.iues-univ.com/iste/about">IUEs Insam
+                                            AFRIQUE</a>
+                                        <a class="dropdown-item" href="https://estuaireemploi.com/">OFFRE EMPLOI JOB
+                                            ETDIANT</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/contact">Contact</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/politique-de-confidantialite">POLITIQUE
+                                            DE CONFIDANTIALITE</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/certificates">certificats</a>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="https://www.iues-univ.com#promoter" class="nav-link">
+                                        Sections Francophones<span class="arrow"></span>
+                                    </a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/bts-commerce-et-gestion">BTS
+                                            COMMERCE ET GESTION</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/bts-agropastoral">BTS
+                                            AGROPASTORAL</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/bts-industrie-et-technologie">BTS
+                                            INDUSTRIE ET TECHNOLOGIE</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/bts-sante">BTS SANTÉ</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/licence-professionnelle">LICENCE
+                                            PROFESSIONNELLE</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/master-professionnel">MASTER
+                                            PROFESSIONNEL</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/club-prepa-emploi">CLUB PREPA
+                                            EMPLOI</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/cycle-ingenierie">CYCLE
+                                            D'INGÉNIERIE</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/gestion-management-hoteliers">GESTION
+                                            MANAGEMENT HOTELIERS</a>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="https://www.iues-univ.com#promoter" class="nav-link">
+                                        Sections Anglophones<span class="arrow"></span>
+                                    </a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/hnd-management---business---law-and-finance">HND
+                                            MANAGEMENT BUSINESS LAW AND FINANCE</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/hnd-agricultural-and-food-science">HND
+                                            SCIENCES AGRICOLES ET ALIMENTAIRES</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/hnd-industry-and-technology">HND
+                                            INDUSTRIE ET TECHNOLOGIE</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/hnd-health">HND SANTÉ</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/professional-bachelor-degree">DIPLÔME
+                                            DE BACHELIER PROFESSIONNEL</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/iste/page/prefessional-master-degree">DIPLÔME
+                                            DE MASTER PROFESSIONNEL</a>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="https://www.iues-univ.com#promoter" class="nav-link">
+                                        Gestion Des Requêtes<span class="arrow"></span>
+                                    </a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <a class="dropdown-item" target='_blank'
+                                            href="https://www.iues-univ.com/home/complaint">PLAINTES ANONYME</a>
+                                        <a class="dropdown-item"
+                                            href="https://www.iues-univ.com/home/administration_complaint">PLAINTES
+                                            ETUDIANTS ET PERSONNEL</a>
+                                        <a class="dropdown-item" target='_blank'
+                                            href="https://www.iues-univ.com/home/others_complaint">PLAINTE PARENTS ET
+                                            STAGIAIRES</a>
+                                        <a class="dropdown-item" target='_blank'
+                                            href="https://www.iues-univ.com/communication/mailbox/compose">DEMANDE D
+                                            INFORMATION SUPPLÉMENTAIRE</a>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="https://www.iues-univ.com/iste/faq" class="nav-link">
+                                        FAQ
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="https://www.iues-univ.com/iste/gallery" class="nav-link">
+                                        Galerie
+                                    </a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="https://iues-univ.com/home/appointment" class="nav-link">
+                                        BUREAU D AIDE ÉTUDIANTS<span class="arrow"></span>
+                                    </a>
+                                    <ul class="dropdown-menu" role="menu">
+                                        <a class="dropdown-item"
+                                            href="https://iues-univ.com/home/appointment">Rendez-vous </a>
+                                    </ul>
+                                </li>
+                                <a href="https://www.iues-univ.com/home/formation_aec"
+                                    class="nav-item complainbtn complainbtn2 me-2" style="background:#DAB430;">
+                                    <img src="https://www.iues-univ.com//assets/frontend/images/aec.svg"
+                                        style="width: 20%;">
+                                    AEC <span class="hover-animation"></span>
+                                </a>
+                                <hr>
+                                <a href="https://www.iues-univ.com/home/admission"
+                                    class="nav-item complainbtn d-md-none d-lg-none d-xl-none"
+                                    style="background: #990478 !important; position: relative; overflow: hidden;">
+                                    Admission en ligne <span class="hover-animation"></span>
+                                </a>
+
+                            </ul>
+                        </div>
+                        <!-- Navbar Collapse Ends -->
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!-- Navbar Ends -->
+    </header>
+    <!-- Header Ends -->
+    <style>
+        #videoElement {
+            width: 100%;
+            max-height: 225px;
+            background-color: #666;
+        }
+    </style>
+
+    <!-- Main Banner Starts -->
+    <div class="main-banner"
+        style="background: url(https://www.iues-univ.com/uploads/frontend/banners/admission1.jpg) center top;">
+        <div class="container px-md-0">
+            <h2><span>PRÉ INSCRIPTION</span></h2>
+        </div>
+    </div>
+    <!-- Main Banner Ends -->
+    <!-- Breadcrumb Starts -->
+    <div class="breadcrumb">
+        <div class="container px-md-0">
+            <ul class="list-unstyled list-inline">
+                <li class="list-inline-item"><a href="https://www.iues-univ.com/home">Accueil</a></li>
+                <li class="list-inline-item active">PRÉ INSCRIPTION</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Breadcrumb Ends -->
+    <!-- Main Container Starts -->
+    <div class="container px-md-0 main-container">
+        <h3 class="main-heading2 mt-0">Remplir le formulaire d'inscription en ligne</h3>
+
+        <h4
+            style="margin-bottom: 0.5rem; font-weight: bold; line-height: 1.2; font-size: 1.5rem; color: rgb(18, 54, 140); margin-top: 15px !important;">
+            <b style="color: rgb(0, 0, 0); font-size: 14px;"><span style="font-size:13.5pt;
+font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:&quot;Times New Roman&quot;;
+color:#12368C;mso-fareast-language:FR-CM">PRÉ-INSCRIPTION</span></b>
+            <font face="Times New Roman"><span style="font-size: 18px;"
+                    data-sider-select-id="171b187a-32e3-49eb-8ac2-0f15185a2d4f">&nbsp;EN LIGNE</span></font>
+        </h4>
+        <h2 style="line-height: 1.4; margin-top: 0px; margin-bottom: 0.75em;">
+            <p
+                style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                <font face="Times New Roman"><span style="font-size: 18px;">Merci d’avoir choisi le</span><b><span
+                            style="color: rgb(95, 99, 104); font-size: 18px;">CFP</span><span
+                            style="color: rgb(77, 81, 86); font-size: 18px;">-</span></b><span
+                        style="color: rgb(95, 99, 104); font-size: 18px;"><b>MD</b>, l</span><span
+                        style="color: rgb(77, 81, 86); font-size: 18px;">e choix de l'excellence</span><span
+                        style="font-size: 18px;">. Veuillez remplir ce formulaire afin de présenter une demande
+                        d’admission parmi l’ensemble de nos programmes de formation.&nbsp;</span></font>
+            </p>
+        </h2>
+        <h6
+            style="font-family: &quot;Source Sans 3&quot;, SourceSansPro, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; line-height: 3rem; color: rgb(0, 0, 0); margin: 0px 0px 15px; font-size: 2.6rem; letter-spacing: normal;">
+            <table border="0" cellpadding="5" cellspacing="0" width="100%"
+                style="text-align: justify; border-color: rgb(128, 128, 0); font-family: &quot;Times New Roman&quot;;">
+                <tbody>
+                    <tr>
+                        <td class="TD" style="font-size: 10pt;"><b><span style="font-size: 18px;">Astérisque</span></b>
+                            <font color="#FF0000" size="3"><span style="font-size: 18px;">*</span></font><span
+                                style="font-size: 18px;">&nbsp;: les champs identifiés d'un astérisque rouge (</span>
+                            <font color="#FF0000"><span style="font-size: 18px;">*</span></font><span
+                                style="font-size: 18px;">) doivent être obligatoirement remplis.</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </h6>
+        <div class="box2 form-box">
+            <div class="tabs-panel tabs-product">
+                <div class="nav nav-tabs">
+                    <a class="nav-item nav-link active" data-toggle="tab" href="#new-admission" role="tab"
+                        aria-controls="tab-details" aria-selected="true">Admission</a>
+                </div>
+                <div class="tab-content clearfix">
+                    <div class="tab-pane  show active" id="new-admission" role="tabpanel"
+                        aria-labelledby="tab-new-admission">
+                        <form action="" class="frm-submit-data"
+                            enctype="multipart/form-data" method="post" accept-charset="utf-8">
+                            <input type="hidden" name="school_csrf_name" value="f6fad8dbc75f17b90cace7b389bb6d84" />
+                            <div class="headers-line mt-3"><i class="fas fa-school"></i> Les détails académiques</div>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="form-group">
+                                        <label>Nom de l'école <span class="required">*</span></label>
+                                        <input type="text" class="form-control" name="schoolname" value="CFP-MD"
+                                            readonly />
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="form-group">
+                                        <label class="control-label">Domaine <span class="required">*</span></label>
+                                        <select name="section" class='form-control' data-plugin-selectTwo
+                                            id='section_id'>
+                                            <option value="" selected="selected">Sélectionner le domaine</option>
+                                        </select>
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                            </div>
+
+                            <div class="headers-line mt-3"><i class="fas fa-user-graduate"></i> Détails de l'étudiant
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4 mb-sm">
+                                    <div class="form-group">
+                                        <label class="control-label">Prénom <span class="required">*</span></label>
+                                        <input type="text" class="form-control" name="first_name" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-sm">
+                                    <div class="form-group">
+                                        <label class="control-label">Nom <span class="required">*</span></label>
+                                        <input type="text" class="form-control" name="last_name" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-sm">
+                                    <div class="form-group">
+                                        <label class="control-label">Sexe <span class="required">*</span></label>
+                                        <select name="gender" class='form-control' data-plugin-selectTwo>
+                                            <option value="" selected="selected">Sélectionné</option>
+                                            <option value="male">Homme</option>
+                                            <option value="female">Femme</option>
+                                        </select>
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="mobile_no">Numéro mobile</label>
+                                        <input type="text" name="student_mobile_no" class="form-control" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email">Email</label>
+                                        <input type="text" name="student_email" class="form-control" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                            </div>
+
+
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label class="control-label">Quartier</label>
+                                        <select name="neighborhood" class='form-control' data-plugin-selectTwo>
+                                            <option value="" selected="selected">Sélectionné</option>
+                                            <option value="Bandjoun mbo&#039;o">Bandjoun mbo'o</option>
+                                            <option value="Bandjoun tobeu">Bandjoun tobeu</option>
+                                            <option value="Bandjoun eveche1">Bandjoun eveche1</option>
+                                            <option value="Bandjoun eveche2">Bandjoun eveche2</option>
+                                            <option value="Bandjoun eveche3">Bandjoun eveche3</option>
+                                            <option value="Bandjoun Mkombou">Bandjoun Mkombou</option>
+                                            <option value="Bandjoun entre de la ville">Bandjoun entré de la ville
+                                            </option>
+                                            <option value="Bandjoun carrefour le maire">Bandjoun carrefour le maire
+                                            </option>
+                                            <option value="Bandjoun TPO">Bandjoun TPO</option>
+                                            <option value="Bandjoun cami toyota ">Bandjoun cami toyota</option>
+                                            <option value="KAMKOP carrefour camoco">KAMKOP carrefour camoco</option>
+                                            <option value="KAMKOP palace">KAMKOP palace</option>
+                                            <option value="KAMKOP ta’aba">KAMKOP ta'aba</option>
+                                            <option value="KAMKOP mairie rural">KAMKOP mairie rural</option>
+                                            <option value="KAMKOP tankou">KAMKOP tankou</option>
+                                            <option value="KAMKOP marche B ">KAMKOP marche B</option>
+                                            <option value="KAMKOP casa">KAMKOP casa</option>
+                                            <option value="KAMKOP totale d’en bas et haut">KAMKOP totale d'en bas et
+                                                haut</option>
+                                            <option value="DJEMOM quartier haoussa">DJEMOM quartier haoussa</option>
+                                            <option value="DJEMOM marche bipmop">DJEMOM marche bipmop</option>
+                                            <option value="DJEMOM TPO">DJEMOM TPO</option>
+                                            <option value="DJEMOM cami">DJEMOM cami</option>
+                                            <option value="DJEMOM tyo ville">DJEMOM tyo ville</option>
+                                            <option value="CAMPUS A stade damedzi">CAMPUS A stade damedzi</option>
+                                            <option value="CAMPUS A eveche 1">CAMPUS A eveche 1</option>
+                                            <option value="CAMPUS A sekem">CAMPUS A sekem</option>
+                                            <option value="CAMPUS A PMUC">CAMPUS A PMUC</option>
+                                            <option value="CAMPUS A madelon">CAMPUS A madelon</option>
+                                            <option value="CAMPUS A gabonbar">CAMPUS A gabonbar</option>
+                                            <option value="CAMPUS A carrefour caisse">CAMPUS A carrefour caisse</option>
+                                            <option value="CAMPUS A TPO">CAMPUS A TPO</option>
+                                            <option value="CAMPUS A cami">CAMPUS A cami</option>
+                                            <option value="CAMPUS A tamdja">CAMPUS A tamdja</option>
+                                            <option value="SOCADA carrefour caisse">SOCADA carrefour caisse</option>
+                                            <option value="SOCADA brasserie">SOCADA brasserie</option>
+                                            <option value="SOCADA stade eveche 1">SOCADA stade eveche 1</option>
+                                            <option value="SOCADA sekem">SOCADA sekem</option>
+                                            <option value="SOCADA TPO">SOCADA TPO</option>
+                                            <option value="SOCADA quartier haoussa">SOCADA quartier haoussa</option>
+                                            <option value="SOCADA bipmop">SOCADA bipmop</option>
+                                            <option value="SOCADA djeumoun">SOCADA djeumoun</option>
+                                            <option value="SOCADA cami">SOCADA cami</option>
+                                            <option value="EXPLOSIF explosif">EXPLOSIF explosif</option>
+                                            <option value="EXPLOSIF saint thomas">EXPLOSIF saint thomas</option>
+                                            <option value="EXPLOSIF touristique">EXPLOSIF touristique</option>
+                                            <option value="EXPLOSIF total">EXPLOSIF total</option>
+                                            <option value="EXPLOSIF cami TPO">EXPLOSIF cami TPO</option>
+                                            <option value="TOUGANG marche tougang">TOUGANG marche tougang</option>
+                                            <option value="TOUGANG binome">TOUGANG binome</option>
+                                            <option value="TOUGANG bipmop">TOUGANG bipmop</option>
+                                            <option value="TOUGANG TPO">TOUGANG TPO</option>
+                                            <option value="TOUGANG quartier haoussa">TOUGANG quartier haoussa</option>
+                                            <option value="TOUGANG cami">TOUGANG cami</option>
+                                        </select>
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label class="control-label">Adresse actuelle <span
+                                                class="required">*</span></label>
+                                        <textarea class="form-control" name="present_address" rows="2"
+                                            placeholder="Adresse actuelle"></textarea>
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group">
+                                        <label class="control-label">Ville <span class="required">*</span></label>
+                                        <input type="text" class="form-control" name="city" value="" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group">
+                                        <label class="control-label">Pays <span class="required">*</span></label>
+                                        <input type="text" class="form-control" name="state" value="" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--custom fields details-->
+                            <div class="row" id="customFields">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="birthday">Date de naissance <span class="required">*</span></label>
+                                        <input type="date" class="form-control" data-plugin-datepicker name="birthday"
+                                            value="" id="birthday" autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group"><label class="control-label">Lieu de naissance <span
+                                                class="required">*</span></label><input type="text" class="form-control"
+                                            autocomplete="off" name="custom_fields[student][1]" value="" /><span
+                                            class="error"></span></div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group"><label class="control-label">Région</label><select
+                                            class="form-control" data-plugin-selectTwo data-width="100%"
+                                            data-minimum-results-for-search="Infinity" name="custom_fields[student][3]">
+                                            <option value="">Select</option>
+                                            <option value="extreme_nord">Extrême-Nord</option>
+                                            <option value="nord">Nord</option>
+                                            <option value="adamaoua">Adamaoua</option>
+                                            <option value="est">Est</option>
+                                            <option value="centre">Centre</option>
+                                            <option value="sud">Sud</option>
+                                            <option value="littoral">Littoral</option>
+                                            <option value="ouest">Ouest</option>
+                                            <option value="nord_ouest">Nord-Ouest</option>
+                                            <option value="sud_ouest">Sud-Ouest</option>
+                                        </select><span class="error"></span></div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group"><label class="control-label">Départerment</label><select
+                                            class="form-control" data-plugin-selectTwo data-width="100%"
+                                            data-minimum-results-for-search="Infinity" name="custom_fields[student][2]">
+                                            <option value="">Select</option>
+                                            <option value="djerem"> Djérem</option>
+                                            <option value="faro_et_deo">Faro-et-Déo</option>
+                                            <option value="mayo">Mayo</option>
+                                            <option value="banyo">Banyo</option>
+                                            <option value="mbere">Mbéré</option>
+                                            <option value="vina">Vina</option>
+                                            <option value="haute_sanaga">Haute-Sanaga</option>
+                                            <option value="lekie">Lekié</option>
+                                            <option value="mbam_et_inoubou">Mbam-et-Inoubou</option>
+                                            <option value="mbam_et_kim">Mbam-et-Kim</option>
+                                            <option value="mefou_et_afamba">Méfou-et-Afamba</option>
+                                            <option value="mefou_et_akono">Méfou-et-Akono</option>
+                                            <option value="mfoundi">Mfoundi</option>
+                                            <option value="nyong_et_kelle">Nyong-et-Kellé</option>
+                                            <option value="nyong_et_mfoumou">Nyong-et-Mfoumou</option>
+                                            <option value="nyong_et_so_o">Nyong-et-So'o</option>
+                                            <option value="boumba_et_ngoko">Boumba-et-Ngoko</option>
+                                            <option value="haut_nyong">Haut-Nyong</option>
+                                            <option value="kadey">Kadey</option>
+                                            <option value="lom_et_djerem">Lom-et-Djérem</option>
+                                            <option value="diamare">Diamaré</option>
+                                            <option value="logone_et_chari">Logone-et-Chari</option>
+                                            <option value="mayo_danay">Mayo-Danay</option>
+                                            <option value="mayo_kani">Mayo-Kani</option>
+                                            <option value="mayo_sava">Mayo-Sava</option>
+                                            <option value="mayo_tsanaga">Mayo-Tsanaga</option>
+                                            <option value="moungo">Moungo</option>
+                                            <option value="nkam">Nkam</option>
+                                            <option value="sanaga_maritime">Sanaga-Maritime</option>
+                                            <option value="wouri">Wouri</option>
+                                            <option value="benoue">Bénoué</option>
+                                            <option value="faro">Faro</option>
+                                            <option value="mayo_louti">Mayo-Louti</option>
+                                            <option value="mayo_rey">Mayo-Rey</option>
+                                            <option value="boyo">Boyo</option>
+                                            <option value="bui">Bui</option>
+                                            <option value="donga_mantung">Donga-Mantung</option>
+                                            <option value="menchum">Menchum</option>
+                                            <option value="mezam">Mezam</option>
+                                            <option value="momo">Momo</option>
+                                            <option value="ngo_ketunjia">Ngo-Ketunjia</option>
+                                            <option value="bamboutos">Bamboutos</option>
+                                            <option value="haut_nkam">Haut-Nkam</option>
+                                            <option value="hauts_plateaux">Hauts-Plateaux</option>
+                                            <option value="koung_khi">Koung-Khi</option>
+                                            <option value="menoua">Menoua</option>
+                                            <option value="mifi">Mifi</option>
+                                            <option value="nde">Ndé</option>
+                                            <option value="noun">Noun</option>
+                                            <option value="dja_et_lobo">Dja-et-Lobo</option>
+                                            <option value="mvila">Mvila</option>
+                                            <option value="ocean">Océan</option>
+                                            <option value="vallee_du_ntem">Vallée-du-Ntem</option>
+                                            <option value="fako">Fako</option>
+                                            <option value="koupe_manengouba">Koupé-Manengouba</option>
+                                            <option value="lebialem">Lebialem</option>
+                                            <option value="manyu">Manyu</option>
+                                            <option value="meme">Meme</option>
+                                            <option value="ndian">Ndian</option>
+                                        </select><span class="error"></span></div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group"><label class="control-label">Activité Professionnelle <span
+                                                class="required">*</span></label><select class="form-control"
+                                            data-plugin-selectTwo data-width="100%"
+                                            data-minimum-results-for-search="Infinity" name="custom_fields[student][4]">
+                                            <option value="">Select</option>
+                                            <option value="oui">OUI</option>
+                                            <option value="non">NON</option>
+                                        </select><span class="error"></span></div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group"><label class="control-label">Entreprise</label><input
+                                            type="text" class="form-control" autocomplete="off"
+                                            name="custom_fields[student][5]" value="" /><span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 mb-sm">
+                                    <div class="form-group"><label class="control-label">Dernier diplôme <span
+                                                class="required">*</span></label><select class="form-control"
+                                            data-plugin-selectTwo data-width="100%"
+                                            data-minimum-results-for-search="Infinity" name="custom_fields[student][6]">
+                                            <option value="">Select</option>
+                                            <option value="bacc">BACC</option>
+                                            <option value="gce_al"> GCE/AL</option>
+                                            <option value="probatoire">PROBATOIRE</option>
+                                            <option value="bepc">BEPC</option>
+                                            <option value="bachelor_degree">BACHELOR DEGREE</option>
+                                            <option value="master">MASTER</option>
+                                            <option value="licence"> LICENCE</option>
+                                            <option value="bts"> BTS</option>
+                                            <option value="hnd"> HND</option>
+                                        </select><span class="error"></span></div>
+                                </div>
+                                <div class="col-md-3 mb-sm">
+                                    <div class="form-group"><label class="control-label">Date du dernier diplôme <span
+                                                class="required">*</span></label><input type="text" class="form-control"
+                                            data-plugin-datepicker autocomplete="off" name="custom_fields[student][7]"
+                                            value="" /><span class="error"></span></div>
+                                </div>
+                                <div class="col-md-3 mb-sm">
+                                    <div class="form-group"><label class="control-label">Mention du dernier diplôme
+                                            <span class="required">*</span></label><select class="form-control"
+                                            data-plugin-selectTwo data-width="100%"
+                                            data-minimum-results-for-search="Infinity" name="custom_fields[student][8]">
+                                            <option value="">Select</option>
+                                            <option value="passable">Passable</option>
+                                            <option value="assez_bien">Assez Bien</option>
+                                            <option value="bien"> Bien</option>
+                                            <option value="tres_bien"> Très bien</option>
+                                            <option value="excellent"> Excellent </option>
+                                        </select><span class="error"></span></div>
+                                </div>
+                                <div class="col-md-3 mb-sm">
+                                    <div class="form-group"><label class="control-label">Série du dernier diplôme <span
+                                                class="required">*</span></label><input type="text" class="form-control"
+                                            autocomplete="off" name="custom_fields[student][9]" value="" /><span
+                                            class="error"></span></div>
+                                </div>
+                                <div class="col-md-4 mb-sm">
+                                    <div class="form-group"><label class="control-label">École du dernier
+                                            diplôme</label><input type="text" class="form-control" autocomplete="off"
+                                            name="custom_fields[student][10]" value="" /><span class="error"></span>
+                                    </div>
+                                </div>
+                                
+                               
+                               
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group">
+                                        <label for="message">Photo <span class="required">*</span></label>
+                                        <div class="custom-file">
+                                            <input type="file" name="student_photo" class="custom-file-input"
+                                                id="photoFile" accept=".jpg,.jpeg,.png,.bmp"
+                                                onchange="changeCustomUploader(this)">
+                                            <label class="custom-file-label" id="custom_file_label_student_photo"
+                                                for="photoFile">Choose Photo file...</label>
+                                        </div>
+                                        <button type="button" class="btn btn-primary" onclick="openCamera()">Prendre une
+                                            photo</button>
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-sm">
+                                    <div class="form-group">
+                                        <video id="videoElement" autoplay></video>
+                                        <button type="button" class="btn btn-warning"
+                                            onclick="capturePhoto()">Capture</button>
+                                        <canvas id="canvasElement" style="display: none;"></canvas>
+                                    </div>
+                                    <div>
+                                        <img id="photoPreview" class="img-fluid" src="#" alt="Appercu de la photo"
+                                            style="display: none; max-height:100px;" />
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="headers-line mt-3"><i class="fas fa-user-tie"></i> Les details du tuteur</div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label">Nom du tuteur <span
+                                                class="required">*</span></label>
+                                        <input type="text" class="form-control" name="guardian_name" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label">Relation</label>
+                                        <input type="text" name="guardian_relation" class="form-control" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="father_name">Nom du père </label>
+                                        <input type="text" name="father_name" class="form-control" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="mother_name">Nom de la mère</label>
+                                        <input type="text" name="mother_name" class="form-control" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label class="control-label">Occupation</label>
+                                        <input type="text" class="form-control" name="guardian_occupation" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label">Email Tuteur</label>
+                                        <input type="text" class="form-control" name="guardian_email" value=""
+                                            autocomplete="off">
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label class="control-label">Numéro mobile Tuteur <span
+                                                class="required">*</span></label>
+                                        <input type="text" class="form-control" name="guardian_mobile_no" value=""
+                                            autocomplete="off" />
+                                        <span class="error"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                            </div>
+
+
+                            <div class="headers-line mt-3"><i class="far fa-file-archive"></i>Téléchargement de fichier
+                            </div>
+                            <div class="alert alert-info" role="alert">
+                                <h4 class="alert-heading text-danger">NB : Documents à fournir !</h4>
+                                <ul>
+                                    <li>1 : Acte de naissance certifié de moins de 6 mois </li>
+                                    <li>2 : Diplôme donnant droit au concours d'entrée
+                                        certifié </li>
+                                    <li>3 : Carte d'identité (bonne qualité) </li>
+                                </ul>
+                                </ul>
+                                <hr>
+                                <p class="mb-0">Message Documents.</p>
+                                <br>
+                                <a href="contact" class="text-warning">Contact
+                                    admission.</a>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Acte de naissance (certifié) <span
+                                        class="required">*</span></label>
+                                <div class="custom-file">
+                                    <input type="file" name="upload_documents" class="custom-file-input"
+                                        accept="application/pdf" id="documentFile"
+                                        onchange="changeCustomUploader(this); checkFileSize(this);">
+                                    <label class="custom-file-label" id="documentFile_label" for="documentFile">Choisir
+                                        un fichier...</label>
+                                </div>
+                                <span class="error"></span>
+                                <span class="error error_file"></span>
+                            </div>
+
+                           
+
+                            <div class="form-group">
+                                <label for="message">Carte Nationale d'identité <span class="required">*</span></label>
+                                <div class="custom-file">
+                                    <input type="file" name="upload_documents_CNI" class="custom-file-input"
+                                        accept="application/pdf" id="upload_documents_CNI"
+                                        onchange="changeCustomUploader(this); checkFileSize(this);">
+                                    <label class="custom-file-label" id="upload_documents_CNI_label"
+                                        for="upload_documents_CNI">Choisir un fichier...</label>
+                                </div>
+                                <span class="error"></span>
+                                <span class="error error_file_CNI"></span>
+                            </div>
+
+                            <!-- promo code  -->
+                            <div class="headers-line">
+                                <i class="fas fa-university"></i> code promo
+                            </div>
+                            <div class="mb-sm checkbox-replace">
+                                <label class="i-checks">
+                                    <input type="checkbox" id="promo_code_skipper">
+                                    <i> code promo (xxxx-xxxx-xxxx)</i>
+                                </label>
+                            </div>
+
+                            <div id="promo_code_form" style="display: none;">
+                                <div class="row">
+                                    <div class="col-lg-12 mb-sm">
+                                        <div class="form-group">
+                                            <input type="text" style="background-color:#99bddb ;" class="form-control"
+                                                id="promo_code" name="promo_code" value="" />
+                                            <span class="error"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+                            <div class="accordion mb-3" id="accordion-faqs">
+                                <div class="card">
+                                    <div class="card-header" id="faq1">
+                                        <h5 class="card-title" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                                            aria-expanded="false" aria-controls="collapseOne">
+                                            <a>Préparer les documents à fournir</a>
+                                        </h5>
+                                    </div>
+                                    <div id="collapseOne" class="collapse" aria-labelledby="faq1"
+                                        data-parent="#accordion-faqs">
+                                        <div class="card-body">
+                                            <ol style="font-size: 30px; letter-spacing: -1px;">
+                                               
+                                                <li
+                                                    style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                                                    Une photocopie certifiée de l’Acte de naissance datant de moins de
+                                                    06 mois</li>
+                                                <li
+                                                    style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                                                    Une photocopie certifiée du diplôme donnant droit</li>
+                                                <li
+                                                    style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                                                    02 photos d’identité 4X4 en couleur</li>
+                                                <li
+                                                    style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                                                    Deux enveloppes A4 portant l’adresse du candidat</li>
+                                                <li
+                                                    style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                                                    Un reçu de versement des frais de d’inscription</li>
+                                                <li
+                                                    style="text-align: justify; margin-bottom: 1rem; color: rgb(33, 37, 41); font-size: 16px; letter-spacing: normal;">
+                                                    Une inscription en ligne à faire sur le site internet avant le dépôt
+                                                    du dossier.</li>
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-1"
+                                data-loading-text="<i class='fas fa-spinner fa-spin'></i> Processing"><i
+                                    class="fas fa-plus-circle"></i> Envoyer</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('promo_code_skipper').addEventListener('change', function () {
+            var promoCodeForm = document.getElementById('promo_code_form');
+            var promoCodeInput = document.getElementById('promo_code');
+
+            if (this.checked) {
+                $(promoCodeForm).fadeIn("slow");
+            } else {
+                $(promoCodeForm).fadeOut("slow");
+                promoCodeInput.value = '';
+
+            }
+        });
+
+        function checkFileSize(input) {
+            const maxFileSize = 2 * 1024 * 1024;
+            console.log(input.name);
+            const errorMessage = "Le fichier sélectionné dépasse la taille maximale de 2 Mo.";
+            document.querySelector('.error_file').textContent = '';
+            document.querySelector('.error_file_CNI').textContent = '';
+            document.querySelector('.error_file_diplome').textContent = '';
+            if (input.files[0] && input.files[0].size > maxFileSize) {
+                input.value = "";
+                if (input.name == 'upload_documents_CNI') {
+                    document.querySelector('#upload_documents_CNI').classList.add('is-invalid');
+                    document.querySelector('#upload_documents_CNI_label').textContent = "Choose file ...";
+                    document.querySelector('.error_file_CNI').textContent = errorMessage;
+                } else if (input.name == 'upload_documents') {
+                    document.querySelector('#documentFile').classList.add('is-invalid');
+                    document.querySelector('#documentFile_label').textContent = "Choose file ...";
+                    document.querySelector('.error_file').textContent = errorMessage;
+                } else if (input.name == 'upload_documents_diplome') {
+                    document.querySelector('#upload_documents_diplome').classList.add('is-invalid');
+                    document.querySelector('#upload_documents_diplome_label').textContent = "Choose file ...";
+                    document.querySelector('.error_file_diplome').textContent = errorMessage;
+                }
+                return;
+            }
+        }
+
+        async function openCamera() {
+            const video = document.getElementById('videoElement');
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({
+                    video: true
+                });
+                video.srcObject = stream;
+            } catch (err) {
+                console.error('Unable to access camera :' + err);
+                alert('Unable to access camera: ' + err.message);
+            }
+        }
+
+        function capturePhoto() {
+            const canvas = document.getElementById('canvasElement');
+            const video = document.getElementById('videoElement');
+            const context = canvas.getContext('2d');
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            context.drawImage(video, 0, 0, canvas.width, canvas.height);
+            const dataUrl = canvas.toDataURL('image/png');
+
+            // previsualiser la photo
+            const photoPreview = document.getElementById('photoPreview');
+            photoPreview.src = dataUrl;
+            photoPreview.style.display = 'block';
+
+            //mettre la photo dans input
+            const photoInput = document.getElementById('photoFile');
+
+            fetch(dataUrl)
+                .then(res => res.blob())
+                .then(blob => {
+                    const file = new File([blob], "photo.png", {
+                        type: 'image/png'
+                    });
+                    const dataTransfer = new DataTransfer();
+                    dataTransfer.items.add(file);
+                    photoInput.files = dataTransfer.files;
+                    const fileLabel = document.getElementById('custom_file_label_student_photo');
+                    fileLabel.textContent = "photo.png";
+                });
+        }
+        async function listDevices() {
+            const devices = await navigator.mediaDevices.enumerateDevices();
+            devices.forEach(device => {
+                console.log(`${device.kind}: ${device.label} id = ${device.deviceId}`);
+            });
+        }
+
+        listDevices();
+    </script> <!-- Footer Starts -->
+    <footer class="main-footer">
+        <div class="footer-area"
+            style="background: rgb(0, 0, 0) url(https://www.iues-univ.com/assets/frontend/images/07.png);">
+            <div class="container px-md-0">
+                <div class="row">
+                    <div class="col-lg-4 col-md-3 col-sm-12">
+                        <div class="footer-logo">
+                            <img class="img-fluid" src="https://www.iues-univ.com/uploads/frontend/images/logo1.png"
+                                alt="Logo">
+                        </div>
+                        <div class="footer-select mb-3 mt-4">
+                            <div class="form-group">
+                                <select name="branch_id" class='form-control' id='activateSchool' data-plugin-selectTwo>
+                                    <option value="1" selected="selected">IUEs/INSAM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <p class="footer-dec">Rejoignez notre Newsletter Souscrivez à notre Newsletter pour être informé
+                            de toutes nos actualités</p>
+                        <ul class="social">
+                            <li><a href="https://www.facebook.com/Institutuniversitaireetstrategiquedelestuaire/"
+                                    target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="https://twitter.com/insam66222085" target="_blank"><i
+                                        class="fab fa-twitter"></i></a></li>
+                            <li><a href="https://www.youtube.com/channel/UChbDD3oE5i04QMFJoiBJS8g" target="_blank"><i
+                                        class="fab fa-youtube"></i></a></li>
+                            <li><a href="https://google.com" target="_blank"><i class="fab fa-google-plus-g"></i></a>
+                            </li>
+                            <li><a href="https://cm.linkedin.com/company/iues-insam" target="_blank"><i
+                                        class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </li>
+                            <li><a href="www.pinterest.com/insambafoussam" target="_blank"><i
+                                        class="fab fa-pinterest-p"></i></a></li>
+                        </ul>
+
+                    </div>
+                    <div class="col-lg-4 col-md-3 col-sm-12">
+                        <h4>Adresse</h4>
+                        <ul class="list-unstyled address-list">
+                            <li class="clearfix address">
+                                <i class="fas fa-map-marker-alt"></i> Cameroun (Douala, Bafoussam, Yaoundé, Mbouda ),
+                                Gabon (Libreville), Tchad (N'Djamena)
+                            </li>
+                            <li class="clearfix">
+                                <i class="fas fa-phone"></i> +237 690 10 90 91/ 671 29 21 77
+                            </li>
+                            <li class="clearfix">
+                                <i class="fas fa-fax"></i></i> +237 690 10 90 91/ 671 29 21 77
+                            </li>
+                            <li class="clearfix">
+                                <i class="fas fa-envelope"></i> <a
+                                    href="mailto:info@iues-univ.com">info@iues-univ.com</a>
+                            </li>
+                        </ul><br>
+
+                        <!-- <h4>Liens rapides</h4> -->
+                        <!-- <ul class="list-unstyled quick-links">
+                                                        <li><a href="https://www.iues-univ.com/iste/"><i class="fa fa-angle-right"></i> Accueil</a></li>
+                                                        <li><a href="https://www.iues-univ.com/iste/page/1"><i class="fa fa-angle-right"></i> 1</a></li>
+                                                        <li><a href="https://www.iues-univ.com#promoter"><i class="fa fa-angle-right"></i> IUEs Insam</a></li>
+                                                        <li><a href="https://www.iues-univ.com#promoter"><i class="fa fa-angle-right"></i> MOT DU PROMOTEUR</a></li>
+                                                        <li><a href="https://www.iues-univ.com/iste/page/bts-commerce-et-gestion"><i class="fa fa-angle-right"></i> BTS COMMERCE ET GESTION</a></li>
+                                                        <li><a href="https://www.iues-univ.com/iste/page/hnd-management---business---law-and-finance"><i class="fa fa-angle-right"></i> HND MANAGEMENT   BUSINESS   LAW AND FINANCE</a></li>
+                                                        <li><a href="https://www.iues-univ.com/iste/teachers"><i class="fa fa-angle-right"></i> Enseignants</a></li>
+                                                        <li><a href="https://www.iues-univ.com/iste/page/cours"><i class="fa fa-angle-right"></i> Cours</a></li>
+                                            </ul> -->
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <h4>Cours en ligne et en présentiel</h4>
+                        <div class="row">
+                            <div class="col-lg-6 h6 text-lg-center text-left" style="border-right: 1px solid #464646;">
+                                <p>BAFOUSSAM <span class="text-info">(5 CAMPUS)</span></p>
+                                <p>TAMDJA PLACE DES FETES</p>
+                                <p>CAMOCO QUARTIER HAOUSSA</p>
+                                <P>TEL:690 10 90 91/ 671 29 21 77</P>
+                            </div>
+
+                            <div class="col-lg-6 h6 mt-2 text-lg-center text-left">
+                                <p>YAOUNDE <span class="text-info">(1 CAMPUS)</span></p>
+                                <p>NOUVELLE ROUTE OMNISPORT</p>
+                                <P>TEL:673 34 60 23/ 692 57 57 96</P>
+                            </div>
+
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-6 h6 mt-2 text-lg-center text-left"
+                                style="border-right: 1px solid #464646;">
+                                <p>DOUALA <span class="text-info">(5 CAMPUS)</span></p>
+                                <p>NDOKOTI YASSA BONABERI</p>
+                                <P>TEL:696 16 20 16/ 672 46 70 70</P>
+                            </div>
+
+                            <div class="col-lg-6 h6 mt-2 text-lg-center text-left">
+                                <p>MBOUDA <span class="text-info">(1 CAMPUS)</span></p>
+                                <p>BAMESSINGUE VILLE</p>
+                                <P>TEL:655 02 11 46/ 683 64 24 69</P>
+                            </div>
+                        </div>
+                        <div class="row">
+
+                            <div class="col-lg-6 h6 mt-2 text-lg-center text-left"
+                                style="border-right: 1px solid #464646;">
+                                <p>LIBREVILLE GABON <span class="text-info">(1 CAMPUS)</span></p>
+                                <p>CHARBONNAGE</p>
+                                <P>TEL:00241 02 39 16</P>
+                            </div>
+
+                            <div class="col-lg-6 h6 mt-2 text-lg-center text-left">
+                                <p>N'DJAMENA TCHAD <span class="text-info">(1 CAMPUS)</span></p>
+                                <p>SABANGALI</p>
+                                <P>TEL:002335 92 16 06 38 / 00235 68 17 01 83</P>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+        <div class="copyright" style="background-color: #262626; color: #8d8d8d;">
+            <div class="container px-md-0 clearfix text-center">
+                Copyright © 2024 IUES Insam All Rights Reserved </div>
+        </div>
+        <!-- Copyright Ends -->
+    </footer>
+    <!-- Footer Ends -->
+
+    <div class="whatsapp-popup">
+        <div class="whatsapp-button">
+            <i class="fab fa-whatsapp i-open"></i>
+            <i class="far fa-times-circle fa-fw i-close"></i>
+        </div>
+        <div class="popup-content">
+            <div class="popup-content-header">
+                <i class="fab fa-whatsapp"></i>
+                <h5>Start a Conversation<span>Start a Conversation</span></h5>
+            </div>
+            <div class="whatsapp-content">
+                <ul>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237690109091">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/72fbcb3737ab3fb3a745645382eaf4c2.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">SERVICE DE COMMUNICATION - <span
+                                            class="status">Online</span></span> SERVICE DE COMMUNICATION </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237692170601">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/e710de577f08618d21defe74aacdd01a.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">SERVICE SCOLARITÉ - <span
+                                            class="status">Online</span></span> SERVICE SCOLARITÉ </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237656922760">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/bdc1617084f3bf312773889e3eaa30fb.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">SERVICE DE TRANSPORT - <span
+                                            class="status">Online</span></span> SERVICE DE TRANSPORT </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237653725152">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/c01407a1c292aff60e11d9fa485769c3.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">CABINET MÉDICALE - <span
+                                            class="status">Online</span></span> CABINET MÉDICALE </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237658215780">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/f2a901956b692f042ca0d39cc83870ad.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">CABINET RH - <span class="status">Online</span></span>
+                                    CABINET RH </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237651818278">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/ef56dd265fc0d74984d64aa7c574a15b.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">CABINET COMPTABLE - <span
+                                            class="status">Online</span></span> CABINET COMPTABLE </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237695441749">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/b832f5a0b95139a58a198c16363de60a.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">REGISTAIRE - <span class="status">Online</span></span>
+                                    REGISTAIRE </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237655503070">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/a0405f2ad8b978e490a32816c636c80d.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">DIRECTEUR ISSAS - <span
+                                            class="status">Online</span></span> DIRECTEUR ISSAS </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237696642591">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/a0296429c15b45e7eaee24a1caf8a9f7.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">DIRECTEUR ISTE - <span
+                                            class="status">Online</span></span> DIRECTEUR ISTE </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237693072000">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/df2dd3f2f2d943f8185b8ba2aca11835.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">DIRECTEUR INSAM - <span
+                                            class="status">Online</span></span> DIRECTEUR INSAM </span>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="online">
+                        <a class="whatsapp-agent" href="javascript:void(0)" data-number="+237698622716">
+                            <div class="whatsapp-img">
+                                <img src="https://www.iues-univ.com/uploads/images/whatsapp_agent/cb9dd0ca490b984ce2842842fa85d8e0.png"
+                                    class="whatsapp-avatar" width="60" height="60">
+                            </div>
+                            <div>
+                                <span class="whatsapp-text">
+                                    <span class="whatsapp-label">DIRECTEUR CPE - <span
+                                            class="status">Online</span></span> DIRECTEUR CPE </span>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="content-footer">
+                <p>Use this feature to chat with our agent.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <style>
+        .hand-container {
+            position: relative;
+            width: 30px;
+            height: 30px;
+        }
+
+        .hand {
+            position: relative;
+            width: 30px;
+            height: 30px;
+            margin: 0 5px;
+        }
+
+        .hand i,
+        .hand img {
+            font-size: 40px;
+            color: #fff;
+            position: absolute;
+            top: 50%;
+            left: 65%;
+            transform: translate(-50%, -50%);
+            animation: hand-move 2s ease-in-out infinite;
+        }
+
+        @keyframes hand-move {
+            0% {
+                transform: translate(-50%, -50%) rotate(-20deg);
+            }
+
+            50% {
+                transform: translate(-50%, -50%) rotate(20deg);
+            }
+
+            100% {
+                transform: translate(-50%, -50%) rotate(-20deg);
+            }
+        }
+
+
+
+        .text-above {
+            position: absolute;
+            top: -126px;
+            left: -45px;
+            text-align: center;
+        }
+
+        .text-above::after {
+            content: '';
+            position: absolute;
+            left: 55%;
+            bottom: 0;
+            top: -55px;
+            transform: translateX(-50%);
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 10px solid #4A9AE2;
+
+        }
+
+        .btn-secondary {
+            width: 100px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+
+
+
+        .container-promo {
+            background: #fff;
+            /* border-radius: 15px; */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            /* overflow: hidden; */
+            width: 100%;
+            text-align: center;
+        }
+
+        .header {
+            background: #4A9AE2;
+            align-items: center;
+        }
+
+        .header h5 {
+            align-items: center;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 0 0 0 5px;
+            padding-left: 20px;
+
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .content p {
+            margin: 0 0;
+            font-size: 20px;
+            color: #555;
+        }
+
+        .offer {
+            background: #fff;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            height: 300px;
+        }
+
+        .offer img {
+            width: 100%;
+            height: 100%;
+            /* object-fit: cover; */
+        }
+
+        .offer p {
+            margin: 5px 0;
+        }
+
+        .price {
+            font-size: 32px;
+            color: #ff4500;
+            font-weight: bold;
+        }
+
+        .countdown {
+            margin: 20px 0;
+        }
+
+        .countdown p {
+            margin: 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        #timer {
+            font-size: 20px;
+            color: #ff4500;
+            font-weight: bold;
+        }
+
+        .grab-now {
+            background: #9E0A73;
+            color: white;
+            border: 1px solid #4A9AE2;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .grab-now:hover {
+            background: #03CC0B;
+        }
+
+        .modal-content {
+            background: #4f5ff7 !important;
+        }
+
+        .modal {
+            opacity: 0;
+            animation: showModal 0.5s ease-in-out forwards, shakeModal 0.5s 0.5s ease-in-out;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        @keyframes showModal {
+            0% {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes shakeModal {
+            0% {
+                transform: translateX(0);
+            }
+
+            25% {
+                transform: translateX(-10px);
+            }
+
+            50% {
+                transform: translateX(10px);
+            }
+
+            75% {
+                transform: translateX(-10px);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        .img-about {
+            width: 100%;
+            max-height: 270px !important;
+            /* object-fit: 270px !important; */
+        }
+
+
+
+
+        .app-popup {
+            z-index: 950;
+            position: fixed;
+            bottom: 90px;
+            right: 25px;
+        }
+
+        .app-popup .app-button {
+            display: flex;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            color: #fff;
+            background: #03cc0b;
+            border-radius: 100%;
+            cursor: pointer;
+            transition: ease transform 300ms;
+            overflow: hidden;
+            box-shadow: 0 0 15px -5px rgba(0, 0, 0, .3);
+        }
+
+        .app-popup .app-button i {
+            font-size: 30px;
+        }
+
+        .app-popup .lang-button {
+            display: flex;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            color: #fff;
+            background: #03cc0b;
+            border-radius: 100%;
+            cursor: pointer;
+            transition: ease transform 300ms;
+            overflow: hidden;
+            box-shadow: 0 0 15px -5px rgba(0, 0, 0, .3);
+        }
+
+        .app-popup .app-button i {
+            font-size: 30px;
+        }
+    </style>
+    <a class="lang-popup d-block" href="https://www.iues-univ.com/home/affilate_programme">
+
+        <div class="lang-button" style="margin-top: -170px !important; background: #990478 !important">
+            <div class="hand-container" style="display: inline-block; vertical-align: middle;">
+                <div class="hand">
+                    <i class="fa-solid fa-handshake-angle"></i>
+                </div>
+            </div>
+            <i class="far fa-times-circle fa-fw i-close" style="margin-left: -2px !important;"></i>
+        </div>
+        <div class="text-above">
+            <p style="margin-top: -190px !important; background: #990478 !important" class="btn btn-secondary">
+                Programme <br>
+                Affiliation </p>
+        </div>
+    </a>
+
+    <!-- <a class="app-popup d-block" hidden type="button" id="install_button">
+
+    <div class="app-button" style="margin-top: -170px !important; background: #4A9AE2 !important">
+        <div class="hand-container" style="display: inline-block; vertical-align: middle;">
+            <div class="hand">
+                <img style="height: 55px !important; width: 55px !important" src="https://www.iues-univ.com/assets/frontend/images/app5.jpg" class="img-fs" height="" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="text-above">
+        <p style="margin-top: -190px !important; background: #4A9AE2 !important" class="btn btn-secondary">
+            Télécharger            <br>
+            <span class=" text-uppercase">
+                Application            </span>
+        </p>
+    </div>
+</a> -->
+
+    <script>
+        let deferredPrompt;
+
+        function checkIfAppIsInstalled() {
+            const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
+            if (isStandalone) {
+                document.getElementById('install_button').style.display = 'none';
+            }
+        }
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+
+            checkIfAppIsInstalled();
+            if (!document.getElementById('install_button').hidden) {
+                document.getElementById('install_button').hidden = false;
+            }
+        });
+
+        document.getElementById('install_button').addEventListener('click', () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then((choiceResult) => {
+                    if (choiceResult.outcome === 'accepted') {
+                        console.log('Installation acceptée');
+                    } else {
+                        console.log('Installation refusée');
+                    }
+                    deferredPrompt = null;
+                });
+            }
+        });
+
+        window.addEventListener('appinstalled', () => {
+            console.log('Application installée');
+            document.getElementById('install_button').style.display = 'none';
+        });
+
+        document.addEventListener('DOMContentLoaded', checkIfAppIsInstalled);
+    </script>
+
+
+
+    <div class="modal" id="staticBackdrop" data-backdrop="static" data-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header text-dark header text-center">
+                    <h5 class="" id="staticBackdropLabel">FORMATION CONTINUE AEC </h5>
+                    <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="container-promo">
+                    <div class="content">
+                        <div id="carouselExampleDark" style="max-width: 600px; max-height: 300px !important;"
+                            class="carousel me-3 mx-2  wel-img  me-md-3 mb-3 slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active" data-bs-interval="5000">
+                                    <img class="img-about" src="https://www.iues-univ.com/assets/images/welcome1.jpg">
+                                </div>
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/frontend/images/fiche_aec.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about" src="https://www.iues-univ.com/assets/images/bourse.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/mecatronique.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about" src="https://www.iues-univ.com/assets/images/projet-pro.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/professionnalisation1.jpg">
+                                </div>
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/nos-etudiant.jpg">
+                                </div>
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/stages-nationaux.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/certification-inter.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/assurance-education.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/bus-etudiant.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/des-job-etudiant.jpg">
+                                </div>
+
+                                <div class="carousel-item" data-bs-interval="3000">
+                                    <img class="img-about"
+                                        src="https://www.iues-univ.com/assets/images/ancadrement.jpg">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="countdown">
+                            <p>Le temps passe</p>
+                            <div id="timer">22 MIN 04 S 23 MS</div>
+                        </div>
+                        <a href="https://www.iues-univ.com/home/formation_aec" class="grab-now">SAVOIR PLUS (AEC)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="#" class="back-to-top"><i class="far fa-arrow-alt-circle-up"></i></a>
+    <div class="lang-popup" id="lang-popup">
+        <div class="lang-button" id="lang-button" style="margin-top: -110px !important; background: #E32D31 !important">
+            <i class="fa fa-language i-open i-plain text-white" style="margin-left: 7px !important;"></i>
+            <i class="far fa-times-circle fa-fw i-close" style="margin-left: -2px !important;"></i>
+        </div>
+        <div class="popup-content">
+            <div class="popup-content-header" style="background: #E32D31;">
+                <i class="fa fa-language i-plain text-white me-4"></i>
+                <h5>change language<span>french</span></h5>
+            </div>
+            <div class="lang-content text-center">
+                <a class="dropdown-item" href="https://www.iues-univ.com/translations_visitor/set_language/english">
+                    <img class="ln-img" src="https://www.iues-univ.com/uploads/language_flags/flag_1_thumb.png"
+                        alt="english"> English </a>
+                <a class="dropdown-item" href="https://www.iues-univ.com/translations_visitor/set_language/french">
+                    <img class="ln-img" src="https://www.iues-univ.com/uploads/language_flags/flag_4_thumb.png"
+                        alt="french"> French <i class="fas fa-check"></i> </a>
+            </div>
+            <div class="content-footer">
+                <p>change language text</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- JS Files -->
+    <script src="https://www.iues-univ.com/assets/frontend/js/adminlte.js"></script>
+    <script src="https://www.iues-univ.com/assets/frontend/js/bootstrap.min.js"></script>
+    <script src="https://www.iues-univ.com/assets/vendor/bootstrap-fileupload/bootstrap-fileupload.min.js"></script>
+    <script src="https://www.iues-univ.com/assets/frontend/js/owl.carousel.min.js"></script>
+    <script src="https://www.iues-univ.com/assets/frontend/plugins/shuffle/jquery.shuffle.modernizr.min.js"></script>
+    <script src="https://www.iues-univ.com/assets/vendor/select2/js/select2.full.min.js"></script>
+    <!-- <script src="https://www.iues-univ.com/assets/vendor/bootstrap-datepicker/js/bootstrap-datepicker.min.js"></script> -->
+    <script src="https://www.iues-univ.com/assets/vendor/sweetalert/sweetalert.min.js"></script>
+    <script
+        src="https://www.iues-univ.com/assets/frontend/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
+    <script src="https://www.iues-univ.com/assets/frontend/js/custom.js"></script>
+
+    <script src="https://www.iues-univ.com/assets/frontend/js/collapse.js"
+        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+        crossorigin="anonymous"></script>
+
+    <script type="text/javascript">
+        const targetDate = new Date().getTime() + (22 * 60 + 4) * 1000;
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const timeRemaining = targetDate - now;
+
+            if (timeRemaining < 0) {
+                document.getElementById('timer').textContent = '00 MIN 00 S 00 MS';
+            } else {
+                const minutes = Math.floor((timeRemaining % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeRemaining % (1000 * 60)) / 1000);
+                const milliseconds = Math.floor((timeRemaining % 1000));
+
+                document.getElementById('timer').textContent = `${padZero(minutes)} MIN ${padZero(seconds)} S ${padZero(milliseconds)} MS`;
+            }
+        }
+
+        function padZero(number) {
+            return number.toString().padStart(2, '0');
+        }
+
+        setInterval(updateTimer, 10);
+    </script>
+    <script type="text/javascript">
+        function openModal() {
+            if (!sessionStorage.getItem("modalShownPromocode")) {
+                var myModal = new bootstrap.Modal(document.getElementById('staticBackdrop'), {
+                    keyboard: false
+                });
+                myModal.show();
+                sessionStorage.setItem("modalShownPromocode", "true");
+            }
+        }
+
+        function closeModal() {
+            var myModal = new bootstrap.Modal(document.getElementById('staticBackdrop'));
+            myModal.hide();
+            sessionStorage.removeItem("modalShownPromocode"); // Pour permettre de le montrer à nouveau
+        }
+
+        function scheduleModalReopen() {
+            setTimeout(function () {
+                openModal();
+            }, 3600000); // 3600000 ms = 1 heure
+        }
+
+        window.addEventListener('load', function () {
+            if (window.location.pathname != "/eduflow/example/event") {
+                openModal();
+                scheduleModalReopen(); // Planifie la réouverture après 1 heure
+            }
+        });
+
+        document.getElementById('staticBackdrop').addEventListener('hidden.bs.modal', function () {
+            closeModal();
+            scheduleModalReopen(); // Planifie la réouverture après 1 heure
+        });
+    </script>
+    <script type="text/javascript"
+        src="https://www.iues-univ.com/assets/frontend/js/js-order/jquery.counterup.min.js"></script>
+    <script type="text/javascript" src="https://www.iues-univ.com/assets/frontend/js/js-order/custom.js"></script>
+</body>
+
+</html>
